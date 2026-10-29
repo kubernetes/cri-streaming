@@ -12,9 +12,9 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0
 	google.golang.org/grpc v1.85.0
-	k8s.io/cri-api v0.0.0-20261027162606-5aafc1b19848
+	k8s.io/cri-api v0.38.0-alpha.3
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/streaming v0.0.0-20261023231301-c83a32ac951b
+	k8s.io/streaming v0.38.0-alpha.3
 )
 
 require (
