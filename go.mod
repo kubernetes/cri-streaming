@@ -12,9 +12,9 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0
 	google.golang.org/grpc v1.85.0
-	k8s.io/cri-api v0.0.0
+	k8s.io/cri-api v0.0.0-20261102174932-4f30a580371c
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/streaming v0.0.0
+	k8s.io/streaming v0.0.0-20261102164054-f3c80b94db5e
 )
 
 require (
@@ -27,9 +27,4 @@ require (
 	google.golang.org/genproto/googleapis/rpc v0.0.0-20260928230214-8a89bd6388cc // indirect
 	google.golang.org/protobuf v1.36.12 // indirect
 	k8s.io/utils v0.0.0-20260626114624-be93311217bd // indirect
-)
-
-replace (
-	k8s.io/cri-api => ../cri-api
-	k8s.io/streaming => ../streaming
 )
