@@ -2,9 +2,9 @@
 
 module k8s.io/cri-streaming
 
-go 1.27.0
+go 1.26.0
 
-godebug default=go1.27
+godebug default=go1.26
 
 require (
 	github.com/emicklei/go-restful/v3 v3.14.0
@@ -12,9 +12,9 @@ require (
 	github.com/stretchr/testify v1.12.1
 	go.uber.org/goleak v1.3.0
 	google.golang.org/grpc v1.85.0
-	k8s.io/cri-api v0.0.0-20261102174932-4f30a580371c
+	k8s.io/cri-api v0.0.0-20261113014925-39910d9834a3
 	k8s.io/klog/v2 v2.140.0
-	k8s.io/streaming v0.0.0-20261102164054-f3c80b94db5e
+	k8s.io/streaming v0.0.0-20261205062653-0831821d2ac1
 )
 
 require (
